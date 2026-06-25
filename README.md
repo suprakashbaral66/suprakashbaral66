@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Suprakash Baral 👋
 
-<!--
-**suprakashbaral66/suprakashbaral66** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 M.Sc. Cybersecurity & Digital Forensics
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Linux
+- Git
+- Networking
+- Digital Forensics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Penetration Testing
+- Malware Analysis
+- Incident Response
+
+## Goals
+- Build cybersecurity tools
+- Contribute to open source
+- Land a cybersecurity job
+
+## Connect
+LinkedIn:https://www.linkedin.com/in/suprakash-baral-3a1584296/
+Email:suprakashbaral66@gmail.com
