@@ -20,5 +20,5 @@
 - Land a cybersecurity job
 
 ## Connect
-LinkedIn:https://www.linkedin.com/in/suprakash-baral-3a1584296/
+LinkedIn:https://www.linkedin.com/in/suprakash-baral/
 Email:suprakashbaral66@gmail.com
